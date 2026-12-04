@@ -6,6 +6,22 @@
   <description>Updates and events on the Darkholm Minecraft server.</description>
   <language>en</language>
   <item>
+    <title>The Mob Arena is open: how long can thy party hold?</title>
+    <link>https://darkholm.live/news.html#mob-arena-open</link>
+    <guid isPermaLink="true">https://darkholm.live/news.html#mob-arena-open</guid>
+    <pubDate>Thu, 03 Dec 2026 20:00:00 +0000</pubDate>
+    <category>PvE</category>
+    <description>Endless waves, a boss every fifth wave, five classes to choose from and no limit on party size. Survive for Factions coin and crate keys. Type /ma join or walk through the Mob Arena gate.</description>
+  </item>
+  <item>
+    <title>The Darkholm Pass has a new command: /dhpass</title>
+    <link>https://darkholm.live/news.html#dhpass</link>
+    <guid isPermaLink="true">https://darkholm.live/news.html#dhpass</guid>
+    <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+    <category>Battle Pass</category>
+    <description>The Darkholm Pass now opens with /dhpass. Quests, tiers and rewards are unchanged, and the old /pass command is retired. /bp belongs to thy satchel alone.</description>
+  </item>
+  <item>
     <title>The Thanksgiving Feast: a free rank for every player</title>
     <link>https://darkholm.live/news.html#thanksgiving-feast</link>
     <guid isPermaLink="true">https://darkholm.live/news.html#thanksgiving-feast</guid>
@@ -51,7 +67,7 @@
     <guid isPermaLink="true">https://darkholm.live/news.html#darkholm-pass</guid>
     <pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
     <category>Battle Pass</category>
-    <description>A monthly battle pass with daily and weekly quests, 30 tiers of rewards and a season leaderboard. Open it with /pass. Three daily quests reset at midnight and three weekly quests reset on Monday (Pacific time): mining, farming, fishing, slaying, building, voting and more. Every 1,000 XP is a new tier. The free track has crate keys, golden apples, XP bottles, Mending and other enchanted books, a totem and six titles. Donor ranks also get a cosmetic premium track: banners, armor trims and four more titles. Wear a title next to your name in chat with /pass titles. Everything resets on the 1st of each month, and the season&#x27;s top three earn a title for that month. Quests don&#x27;t count in the Great Hall.</description>
+    <description>A monthly battle pass with daily and weekly quests, 30 tiers of rewards and a season leaderboard. Open it with /dhpass. Three daily quests reset at midnight and three weekly quests reset on Monday (Pacific time): mining, farming, fishing, slaying, building, voting and more. Every 1,000 XP is a new tier. The free track has crate keys, golden apples, XP bottles, Mending and other enchanted books, a totem and six titles. Donor ranks also get a cosmetic premium track: banners, armor trims and four more titles. Wear a title next to your name in chat with /dhpass titles. Everything resets on the 1st of each month, and the season&#x27;s top three earn a title for that month. Quests don&#x27;t count in the Great Hall.</description>
   </item>
   <item>
     <title>No more reinforced deepslate in OneBlock</title>

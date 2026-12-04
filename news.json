@@ -1,5 +1,19 @@
 [
  {
+  "id": "mob-arena-open",
+  "date": "2026-12-03",
+  "tag": "PvE",
+  "title": "The Mob Arena is open: how long can thy party hold?",
+  "summary": "Endless waves, a boss every fifth wave, five classes to choose from and no limit on party size. Survive for Factions coin and crate keys. Type /ma join or walk through the Mob Arena gate."
+ },
+ {
+  "id": "dhpass",
+  "date": "2026-12-03",
+  "tag": "Battle Pass",
+  "title": "The Darkholm Pass has a new command: /dhpass",
+  "summary": "The Darkholm Pass now opens with /dhpass. Quests, tiers and rewards are unchanged, and the old /pass command is retired. /bp belongs to thy satchel alone."
+ },
+ {
   "id": "thanksgiving-feast",
   "date": "2026-11-25",
   "tag": "Events",
@@ -39,7 +53,7 @@
   "date": "2026-11-12",
   "tag": "Battle Pass",
   "title": "The Darkholm Pass",
-  "summary": "A monthly battle pass with daily and weekly quests, 30 tiers of rewards and a season leaderboard. Open it with /pass."
+  "summary": "A monthly battle pass with daily and weekly quests, 30 tiers of rewards and a season leaderboard. Open it with /dhpass."
  },
  {
   "id": "oneblock-reinforced-deepslate",
