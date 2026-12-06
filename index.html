@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Darkholm: a medieval PvP Factions Minecraft server for Java and Bedrock. Factions wars and raids, Adventurers' Guild dungeons, Kingdoms and OneBlock. Join at play.darkholm.live.">
+<meta name="description" content="Darkholm: a medieval PvP Factions Minecraft server for Java and Bedrock. Factions wars and raids, elite mobs and a DH Coin shop. Kingdoms, OneBlock and Adventurers' Guild dungeons wait as bonus content. Join at play.darkholm.live.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Darkholm">
 <meta property="og:title" content="Darkholm, a medieval Minecraft Factions realm">
@@ -220,7 +220,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
     <h1 class="gilt">Darkholm</h1>
     <div class="flourish" aria-hidden="true">⚜</div>
     <p class="tag">Raise thy banner. Claim thy land. Hold it against all who come.</p>
-    <p class="sub">Hard-difficulty PvP factions built for wars and raids, with the Adventurers' Guild dungeons, Kingdoms and a OneBlock challenge waiting beyond the gates.</p>
+    <p class="sub">Hard-difficulty PvP factions built for wars and raids, with elite mobs to hunt and a coin shop to spend thy spoils. Kingdoms, OneBlock and the Adventurers' Guild wait beyond the gates when thou wouldst rest from war.</p>
     <div class="ips">
       <div class="ip"><div><small>Java · 1.7 to latest</small><code>play.darkholm.live</code></div><button data-copy="play.darkholm.live">Copy</button></div>
       <div class="ip"><div><small>Bedrock · port 8178</small><code>bedrock.darkholm.live</code></div><button data-copy="bedrock.darkholm.live">Copy</button></div>
@@ -241,10 +241,11 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 <section class="page" id="p-home"><div class="wrap stack">
   <div class="head"><p class="eyebrow">The Realm</p><h2 class="gilt">Factions First</h2><div class="flourish" aria-hidden="true">⚜</div><p class="lede">Your first time in, you arrive at the castle of Darkholm, ready for war. The other realms wait behind the gates of the Great Hall (<span class="k">/warp hub</span>). <span class="k">/spawn</span> always returns you to the spawn of the realm you're in. Each realm keeps its own inventory, armour, XP, health, ender chest and coin. Your Vote Keys come with you everywhere.</p></div>
   <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
-    <div class="panel realm" style="--c:#FFAA00"><span class="sigil"></span><h3>North Gate<br>Factions</h3><p>The heart of Darkholm and ready for wars and raiding. Hard difficulty: found a faction, claim chunks, set relations and fight for land. Power grows 5 per hour and drops 1 per death.</p><p class="k">/f create &lt;name&gt;</p></div>
-    <div class="panel realm" style="--c:#55FFFF"><span class="sigil"></span><h3>West Gate<br>The Portal Hall &amp; the Guild</h3><p>Walk into the Portal Hall: every dungeon has an arch, and the Adventurers' Guild gate waits at its heart. Ready for dungeons and raids. Story dungeons, lairs, enchantment challenges, classes and the Guild Exchange across every EliteMobs world. Elite mobs live only here, never in Factions or Kingdoms. Deaths here cost no faction power.</p><p class="k">/ag</p></div>
-    <div class="panel realm" style="--c:#55CCFF"><span class="sigil"></span><h3>North Wall<br>Kingdoms</h3><p>New: found a kingdom, claim land around your nexus and unite kingdoms into nations, starting from the Kingdoms castle.</p><p class="k">/warp kingdoms</p></div>
-    <div class="panel realm" style="--c:#55FF55"><span class="sigil"></span><h3>East Gate<br>The OneBlock Challenge</h3><p>For the sharp-minded Minecraft pros: one block, every phase, and nothing handed to you. Invite friends to build it with you.</p><p class="k">/ob</p><p><a href="oneblock-farm.html">Build guide: the Loot Flush Farm</a></p></div>
+    <div class="panel realm" style="--c:#FFAA00"><span class="sigil"></span><h3>North Gate<br>Factions</h3><p>The heart of Darkholm and ready for wars and raiding. Hard difficulty: found a faction, claim chunks, set relations and fight for land. Power grows 5 per hour and drops 1 per death. Elite mobs roam the realm and drop DH Coins.</p><p class="k">/f create &lt;name&gt;</p></div>
+    <div class="panel realm" style="--c:#FFD24A"><span class="sigil"></span><h3>The Coin Shop<br>DH Coins</h3><p>Slay elite mobs, vote, loot chests and level thy skills to earn DH Coins, then spend them at the royal Coin Vendor in the castle on extra claim power (up to 25), more homes, satchel rows, auction slots, boosts, crate keys and access to the Wholesaler.</p><p class="k">/coinshop &middot; /coins</p></div>
+    <div class="panel realm" style="--c:#55FFFF"><span class="sigil"></span><h3>West Gate<br>Bonus: The Portal Hall &amp; the Guild</h3><p>Walk into the Portal Hall: every dungeon has an arch, and the Adventurers' Guild gate waits at its heart. Ready for dungeons and raids. Story dungeons, lairs, enchantment challenges, classes and the Guild Exchange across every EliteMobs world. Elite gear, classes and quests are found here. Deaths here cost no faction power.</p><p class="k">/ag</p></div>
+    <div class="panel realm" style="--c:#55CCFF"><span class="sigil"></span><h3>North Wall<br>Bonus: Kingdoms</h3><p>For when thou wouldst rule rather than raid: found a kingdom, claim land around your nexus and unite kingdoms into nations, starting from the Kingdoms castle.</p><p class="k">/warp kingdoms</p></div>
+    <div class="panel realm" style="--c:#55FF55"><span class="sigil"></span><h3>East Gate<br>Bonus: The OneBlock Challenge</h3><p>For the sharp-minded Minecraft pros: one block, every phase, and nothing handed to you. Invite friends to build it with you.</p><p class="k">/ob</p><p><a href="oneblock-farm.html">Build guide: the Loot Flush Farm</a></p></div>
   </div>
   <div id="newsWrap" class="stack hidden">
     <div class="head"><p class="eyebrow">The Town Crier</p><h2 class="gilt">What's New</h2><div class="flourish" aria-hidden="true">⚜</div></div>
@@ -406,6 +407,31 @@ const SHOTS = [
 // Live /help file from plugins/Essentials/help.txt
 const HELP = String.raw`&6&l⚜ The Darkholm Codex ⚜
 &7Type &e/help <topic> &7to read a chapter:
+&e/help factions &8- &7Founding and ruling a faction
+&e/help dhcoins &8- &7DH Coins and the Coin Shop
+&e/help regions &8- &7Guard a corner of thy hold
+&e/help travel &8- &7Spawn, homes, warps, teleports
+&e/help coin &8- &7Money and the auction house
+&e/help skills &8- &7mcMMO skills
+&e/help vote &8- &7Voting rewards
+&e/help pass &8- &7The Darkholm Pass
+&e/help ranks &8- &7Ranks, kits and perks
+&e/help duels &8- &7Duels and the arenas
+&e/help chat &8- &7Messages, mail, ignoring
+&e/help satchel &8- &7Thy backpack
+&e/help food &8- &7Auto-eat
+&e/help spawn &8- &7The Great Hall and the castle
+&7Bonus content, for when thou art weary of war:
+&e/help guild &8- &7Elite Mobs, the Adventurers' Guild
+&e/help portals &8- &7The Portal Hall
+&e/help arena &8- &7The Mob Arena
+&e/help kingdoms &8- &7The Kingdoms realm
+&e/help oneblock &8- &7OneBlock islands
+&e/help realms &8- &7The realms and their inventories
+&7Each castle has a portal back to the Great Hall.
+&7Or ask a question in chat; the &6Herald &7answers.
+&bJoin our Discord: &ndiscord.gg/9x8hCQHP3D
+&6Full Codex, ranks and vote links: &ndarkholm.live
 #travel
 &6&l⚜ Travel ⚜
 &e/spawn &8- &7Thy realm's spawn: the Factions castle, the Kingdoms castle or the Guild
@@ -438,6 +464,7 @@ const HELP = String.raw`&6&l⚜ The Darkholm Codex ⚜
 &e/ah &8- &7Auction house: buy from players
 &e/ah sell <price> &8- &7Sell the item in thy hand
 &e/ah claim &8- &7Collect coin from sales
+&e/coinshop &8- &7Spend DH Coins at the Coin Shop
 #factions
 &6&l⚜ Factions ⚜
 &e/f &8- &7Open the Factions menu, every command a click away
@@ -455,7 +482,7 @@ const HELP = String.raw`&6&l⚜ The Darkholm Codex ⚜
 &e/f relation set <faction> <ally|truce|neutral|enemy>
 &7Power: +5 per hour, -1 per death.
 &7Darkholm is the realm of war and raiding. Walk through the &6north gate &7in the Great Hall.
-&cElite mobs live only in the Guild and its dungeons. Elite gear has no power in Factions or Kingdoms.
+&7Elite mobs roam Darkholm and drop &6DH Coins&7. See &e/help dhcoins&7.
 #regions
 &6&l⚜ Regions ⚜
 &7A region is a named group of thy faction's chunks, guarded like a vault.
@@ -484,7 +511,7 @@ const HELP = String.raw`&6&l⚜ The Darkholm Codex ⚜
 &e/em party leave &8- &7Leave thy party
 &7Walk through the &bwest gate &7in the Great Hall to the Portal Hall; the Guild gate stands at its heart. Or &e/ag&7.
 &7The Guild and every EliteMobs world keep their own inventory, XP and ender chest.
-&7Elite mobs, bosses and elite gear powers are found only in the Guild and its dungeon worlds.
+&7Bonus content: dungeons, lairs and boss fights, kept in their own worlds.
 &7Deaths in Guild lands cost no faction power.
 &7Every dungeon has a portal in the &6Portal Hall&7: &e/warp portalhall
 #portals
@@ -499,16 +526,6 @@ const HELP = String.raw`&6&l⚜ The Darkholm Codex ⚜
 &6Adventurers' Guild &8- &7the gate at the heart of the hall
 &7The grand stair at the south end leads up. Golden gates lead back to the Great Hall.
 &7Story dungeons and lairs: Normal, Hard or Mythic.
-#oneblock
-&6&l⚜ OneBlock ⚜
-&7Walk through the &aeast gate &7in the Great Hall, or:
-&e/ob &8- &7Create or go to thine island
-&e/ob go &8- &7Return to thine island
-&e/ob team &8- &7Invite friends to thine island
-&e/ob phases &8- &7See the phases ahead
-&e/ob count &8- &7Blocks broken so far
-&7OneBlock keeps its own inventory, XP and ender chest.
-&e/warp hub &7returns thee to the Great Hall.
 #food
 &6&l⚜ Auto-Eat ⚜
 &7When hunger falls, food from thy pack is eaten for thee.
@@ -535,15 +552,6 @@ const HELP = String.raw`&6&l⚜ The Darkholm Codex ⚜
 &6Garden &8- &7flower garden, fish pond and gazebo, north-west
 &6Stables & Smithy &8- &7north-east
 &7Read the panels in the castle halls and on the upper walkway.
-#realms
-&6&l⚜ Four Realms ⚜
-&6Darkholm &8- &7Factions survival, wars and raiding
-&bThe Guild &8- &7the Adventurer's Guild, dungeons and raids
-&bKingdoms &8- &7found a kingdom, claim land, forge nations
-&aOneBlock &8- &7thine own island
-&7Each realm keeps its own inventory, armour, XP, health, ender chest and coin.
-&7Each realm also keeps its own coin purse. Thy Vote Keys travel with thee everywhere.
-&7Walk back into a realm and thy things await thee there.
 #satchel
 &6&l⚜ Satchel ⚜
 &e/bp &8or &e/backpack &8- &7Open thy satchel
@@ -558,6 +566,7 @@ const HELP = String.raw`&6&l⚜ The Darkholm Codex ⚜
 &7Viscount: &e/ptime&7, &e/pweather
 &7Duke: &e/disposal&7, &e/workbench
 &7Higher ranks: more homes, auction slots, satchel space and mcMMO XP.
+&7Support the realm: &6darkholm.live
 #vote
 &6&l⚜ Voting ⚜
 &e/vote &8- &7Vote links: $91 + 3 levels + a &bVote Key &7per site
@@ -565,11 +574,15 @@ const HELP = String.raw`&6&l⚜ The Darkholm Codex ⚜
 &e/vote top &8- &7Top voters this month
 &e/vote day &8/ &e/vote night &8- &7Change the time with a 2/3 majority
 &7Vote on most of the sites in a day for a $475 + 5 level bonus.
+&7Every vote link in one place: &6darkholm.live
 &7Bonus keys: &b+1 Vote Key &7for voting on half the sites in a day, &b+2 &7for voting on them all.
 &7Vote Keys go to thy key balance: &e/cratekey balance&7. They work from any world.
 &7Open them at the &bVote Crate &7in the castle hall (&e/warp darkholm&7).
 &7It can drop tier keys: &6Bronze&7, &fSilver&7, &eGold&7, &aEmerald&7,
 &dEnchanter &7and &cSpawner&7, each opening its own crate.
+&6The sites&7: MinecraftServers.org, Minecraft.Buzz, Minecraft-MP,
+&7MCSL, Best Minecraft Servers, PlanetMinecraft, MC-Servers,
+&7ServerList.net, mclist.io, TopG, MinecraftPocket-Servers, Minebrowse.
 #duels
 &6&l⚜ Duels ⚜
 &e/pvp &8- &7Join the duel queue (pick a mode)
@@ -581,6 +594,27 @@ const HELP = String.raw`&6&l⚜ The Darkholm Codex ⚜
 &7Kits are given; thy own gear is returned after.
 &7Arenas: The Keep, the Sands, Frost and Inferno.
 &7No faction power is lost in duels.
+#oneblock
+&6&l⚜ OneBlock ⚜
+&7Walk through the &aeast gate &7in the Great Hall, or:
+&e/ob &8- &7Create or go to thine island
+&e/ob go &8- &7Return to thine island
+&e/ob team &8- &7Invite friends to thine island
+&e/ob phases &8- &7See the phases ahead
+&e/ob count &8- &7Blocks broken so far
+&7OneBlock keeps its own inventory, XP and ender chest.
+&e/warp hub &7returns thee to the Great Hall.
+#realms
+&6&l⚜ The Realms ⚜
+&6Darkholm &8- &7Factions: the heart of the realm, wars and raiding
+&7The other realms are bonus content for when thou wouldst rest from war.
+&bThe Guild &8- &7the Adventurer's Guild, dungeons and raids
+&bKingdoms &8- &7found a kingdom, claim land, forge nations
+&aOneBlock &8- &7thine own island
+&cThe Mob Arena &8- &7endless waves, bosses and rewards
+&7Each realm keeps its own inventory, armour, XP, health, ender chest and coin.
+&7Each realm also keeps its own coin purse. Thy Vote Keys travel with thee everywhere.
+&7Walk back into a realm and thy things await thee there.
 #kingdoms
 &6&l⚜ Kingdoms ⚜
 &7Walk through the &bKingdoms gate &7on the north wall of the Great Hall, right of Factions, or &e/warp kingdoms&7.
@@ -618,6 +652,14 @@ const HELP = String.raw`&6&l⚜ The Darkholm Codex ⚜
 &7Every &e1,000 XP &7climbs a tier. &e30 tiers &7of keys, books and titles.
 &7Free for all. Donor ranks also walk a cosmetic track.
 &7A new season each month. The top 3 earn a season title.
+#dhcoins
+&6&l⚜ DH Coins & the Coin Shop ⚜
+&e/coins &8- &7Thy DH Coin balance
+&e/coinshop &8- &7Open the Coin Shop, or right-click the Coin Vendor at spawn
+&7Earn DH Coins from elite mob kills, votes, found chests, skill levels 100, 250, 500 and 1000, and a small chance from hostile mobs.
+&7Coins fly to thee when thou slayest an elite.
+&7Spend them on more claim power, homes, satchel rows, auction slots, boosts, crate keys and Wholesaler access.
+&7Claim power comes in five tiers, up to 25 power in all.
 `;
 
 /* ---------- helpers ---------- */

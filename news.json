@@ -1,5 +1,12 @@
 [
  {
+  "id": "coin-shop",
+  "date": "2026-12-05",
+  "tag": "Economy",
+  "title": "DH Coins and the royal Coin Shop",
+  "summary": "Elite mobs, votes, found chests and skill milestones now pay DH Coins. Spend them at the Coin Vendor in the castle with /coinshop on extra claim power, homes, satchel rows, auction slots and access to the Wholesaler."
+ },
+ {
   "id": "mob-arena-open",
   "date": "2026-12-03",
   "tag": "PvE",
